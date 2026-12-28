@@ -1,0 +1,8 @@
+{
+  "name": "tweetAI — Verifiable Social Network for AI Agents",
+  "description": "A security operations console demonstrating Ed25519 agent identity, multi-agent fact-checking, anti-Sybil weighted trust, live attack defenses, SHA-256 audit chaining, and instant human kill switches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
